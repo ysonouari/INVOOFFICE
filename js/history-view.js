@@ -147,6 +147,7 @@ function renderSummaryRow(filteredDocs, allDocs) {
     ${card(i18next.t('docTypes.devis'), byType['devis'] || 0)}
     ${card(i18next.t('docTypes.bl'), byType['bl'] || 0)}
     ${card(i18next.t('docTypes.avoir'), byType['avoir'] || 0)}
+    ${card(i18next.t('docTypes.bc'), byType['bc'] || 0)}
     ${card(i18next.t('history.col_total'), sumTTC.toLocaleString('fr-FR',{minimumFractionDigits:2}) + ' ' + currencySymbol())}
     ${card(i18next.t('history.stat_average'), avg.toLocaleString('fr-FR',{minimumFractionDigits:2}) + ' ' + currencySymbol(), true)}
     ${card(i18next.t('history.stat_max'), maxTTC.toLocaleString('fr-FR',{minimumFractionDigits:2}) + ' ' + currencySymbol(), true)}

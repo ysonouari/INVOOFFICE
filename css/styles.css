@@ -38,6 +38,8 @@
   --badge-bl-text:#ffcf7b;
   --badge-avoir-bg:#4a1d2c;
   --badge-avoir-text:#ff8caa;
+  --badge-bc-bg:#2d1d4a;
+  --badge-bc-text:#c99aff;
   --shadow-accent-sm:rgba(91,90,224,.12);
   --shadow-accent-md:rgba(91,90,224,.22);
   --shadow-accent-lg:rgba(91,90,224,.45);
@@ -99,6 +101,8 @@
   --badge-bl-text:#92400e;
   --badge-avoir-bg:#fce7f3;
   --badge-avoir-text:#9d174d;
+  --badge-bc-bg:#ede9fe;
+  --badge-bc-text:#5b21b6;
   --shadow-accent-sm:rgba(91,90,224,.10);
   --shadow-accent-md:rgba(91,90,224,.18);
   --shadow-accent-lg:rgba(91,90,224,.35);
@@ -119,6 +123,7 @@
 :root[data-theme="light"] .badge-facture{background:var(--badge-facture-bg);color:var(--badge-facture-text);}
 :root[data-theme="light"] .badge-bl{background:var(--badge-bl-bg);color:var(--badge-bl-text);}
 :root[data-theme="light"] .badge-avoir{background:var(--badge-avoir-bg);color:var(--badge-avoir-text);}
+:root[data-theme="light"] .badge-bc{background:var(--badge-bc-bg);color:var(--badge-bc-text);}
 :root[data-theme="light"] select{
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234a5568' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
 }
@@ -472,6 +477,7 @@ mark.hist-highlight{background:var(--accent-soft, #ececfd);color:var(--text);bor
 .badge-facture{background:var(--badge-facture-bg);color:var(--badge-facture-text);}
 .badge-bl{background:var(--badge-bl-bg);color:var(--badge-bl-text);}
 .badge-avoir{background:var(--badge-avoir-bg);color:var(--badge-avoir-text);}
+.badge-bc{background:var(--badge-bc-bg);color:var(--badge-bc-text);}
 .empty-state{text-align:center;color:var(--muted-2);padding:var(--space-11) 0;font-size:var(--fs-md-2);}
 
 /* Pagination */

@@ -27,7 +27,8 @@
     "devis": "Devis",
     "facture": "Facture",
     "bl": "Bon de livraison",
-    "avoir": "Avoir"
+    "avoir": "Avoir",
+    "bc": "Bon de commande"
   },
   "form": {
     "docType": "Type de document",
